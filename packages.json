@@ -1,0 +1,14 @@
+[
+    {
+        "package": "dcmdata",
+        "url": "https://github.com/r-dcm/dcmdata"
+    },
+    {
+        "package": "dcmstan",
+        "url": "https://github.com/r-dcm/dcmstan"
+    },
+    {
+        "package": "measr",
+        "url": "https://github.com/r-dcm/measr"
+    }
+]
